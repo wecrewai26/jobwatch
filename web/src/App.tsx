@@ -249,10 +249,12 @@ export default function App() {
       <header className="topbar">
         <div className="brand">
           <div className="brand-mark" aria-hidden>
-            Jw
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+              <path d="M2.5 12h4l2.2-5 4.2 10 2.4-5h6.2" />
+            </svg>
           </div>
           <div>
-            <h1>JobWatch</h1>
+            <h1>WeCrew JobWatch</h1>
             <p>Jobs Explorer · live resource view</p>
           </div>
         </div>
@@ -334,6 +336,12 @@ export default function App() {
         </aside>
 
         <main className="main">
+          <section className="hero" aria-labelledby="hero-title">
+            <h2 id="hero-title">Jobs Explorer</h2>
+            <p className="hero-lead">
+              Know the moment a job <em className="grad">fails, stalls or skips.</em>
+            </p>
+          </section>
           <div className="toolbar">
             <label className="search">
               <span aria-hidden>⌕</span>
